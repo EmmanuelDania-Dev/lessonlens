@@ -580,7 +580,7 @@ GitHub: [EmmanuelDania-Dev](https://github.com/EmmanuelDania-Dev)
 
 The LessonLens capstone presentation explains the project's objectives, architecture, processing workflow, API functionality, testing results, limitations, and future improvements.
 
-[View LessonLens Presentation (PDF)](docs/LessonLens_Presentation.pdf)
+[View LessonLens Presentation (PDF)](docs/LessonLens_Presentation_Updated.pdf)
 
 ## Project Demo
 

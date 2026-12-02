@@ -1,0 +1,16 @@
+
+1
+00:00:01,000 --> 00:00:05,000
+Welcome to Python programming.
+
+2
+00:00:06,000 --> 00:00:10,000
+Today, we will learn about variables and data types.
+
+3
+00:00:11,000 --> 00:00:16,000
+Variables are used to store information in a program.
+
+4
+00:00:17,000 --> 00:00:22,000
+Python supports strings, integers, floats, and booleans.
